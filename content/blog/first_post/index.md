@@ -2,15 +2,14 @@
 title = "A blog? In *this* economy?"
 date = 2026-10-14
 description = "My first post. Why am I doing this? What am I doing?"
-updated = 2026-10-15
 [extra]
-status = "draft"
+status = "done"
 +++
 
 For quite a while I've had some ideas for things I wanted to write about, but I
 didn't have a forum where I wanted to share them. Substack is popular, but I
-have some ethical concerns with them.[^1] Also, the things I want to write
-about don't really fit into a particular category - some are about software
+have some ethical concerns with them.[^1] Also, the things I want to write about
+don't really fit into a particular category - some are about software
 engineering, some about service operations, some about organizations. So
 considering one of my primary motivations is getting a job, a lot of my thoughts
 aren't really relevant to put on LinkedIn (and besides, I don't want to feel
@@ -38,7 +37,7 @@ others.
 
 Remember when every other web page had an under construction banner? Pepperidge
 Farm Remembers. Anyway, I was listening to an interview with Maggie Appleton on
-*The Pragmatic Engineer Podcast* and she talked about a digital garden. "It's a
+_The Pragmatic Engineer Podcast_ and she talked about a digital garden. "It's a
 blog where every piece you put up does not have to be finished as long as you
 clearly signal to the audience it's not . . . you can put a piece up that is
 half done and then update it later." [^3] I'm going to try this approach and
@@ -47,12 +46,21 @@ should make it easier to get started if I don't have to feel like things are
 finished in order to publish them. And perhaps having some half-baked ideas out
 there in public will be the prod I need to get them finished. ;-)
 
-Status key:<br />
-💡 idea/stub (might just be a word or a few bullets)<br />
-📝 in-progress/draft (may change quite a bit)<br />
-📕 done (probably won't change)<br />
-📜 maybe outdated (might be wrong or not representative of my current thinking)
+Status key:<br /> 💡 idea/stub (might just be a word or a few bullets)<br /> 📝
+in-progress/draft (may change quite a bit)<br /> 📕 done (probably won't
+change)<br /> 📜 maybe outdated (might be wrong or not representative of my
+current thinking)
 
-[^1]: Substack has (had?) a Nazi problem: [www.theguardian.com/media/2026/feb/07/revealed-how-substack-makes-money-from-hosting-nazi-newsletters](https://www.theguardian.com/media/2026/feb/07/revealed-how-substack-makes-money-from-hosting-nazi-newsletters?isExternal=true), [www.engadget.com/apps/substack-accidentally-sent-push-alerts-promoting-a-nazi-publication-191004115.html](https://www.engadget.com/apps/substack-accidentally-sent-push-alerts-promoting-a-nazi-publication-191004115.html)
-[^2]: *Chicana on the Edge*, "I Have No Niche": [reginachicana.com/2026/08/i-have-no-niche/](https://reginachicana.com/2026/08/i-have-no-niche/)
-[^3]: Maggie Appleton on *The Pragmatic Engineer* podcast: [youtu.be/KZSzF0KEFRg?t=4457&si=rgZvvLh4ZGXYrI2O](https://youtu.be/KZSzF0KEFRg?t=4457&si=rgZvvLh4ZGXYrI2O)
+[^1]:
+    Substack has (had?) a Nazi problem:
+    [www.theguardian.com/media/2026/feb/07/revealed-how-substack-makes-money-from-hosting-nazi-newsletters](https://www.theguardian.com/media/2026/feb/07/revealed-how-substack-makes-money-from-hosting-nazi-newsletters?isExternal=true),
+    [www.engadget.com/apps/substack-accidentally-sent-push-alerts-promoting-a-nazi-publication-191004115.html](https://www.engadget.com/apps/substack-accidentally-sent-push-alerts-promoting-a-nazi-publication-191004115.html)
+
+[^2]:
+    _Chicana on the Edge_, "I Have No Niche":
+    [reginachicana.com/2026/08/i-have-no-niche/](https://reginachicana.com/2026/08/i-have-no-niche/)
+
+[^3]:
+    Maggie Appleton on _The Pragmatic Engineer_ podcast:
+    [youtu.be/KZSzF0KEFRg?t=4457&si=rgZvvLh4ZGXYrI2O](https://youtu.be/KZSzF0KEFRg?t=4457&si=rgZvvLh4ZGXYrI2O)
+
