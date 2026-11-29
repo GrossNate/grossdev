@@ -13,14 +13,15 @@ theme = "linkita"
 generate_feeds = false
 feed_filenames = ["rss.xml"]
 
-title = "gross.dev"
+title = "Gross.dev"
 description = "Nate Gross' website"
+author = "grossnate"
 
 [search]
 index_format = "elasticlunr_javascript"
 
 [markdown]
-github_alerts=true
+github_alerts = true
 
 [markdown.highlighting]
 theme = "catppuccin-mocha"
@@ -36,21 +37,23 @@ profile = "grossnate"
 mermaid = true
 
 page_info = [
-  {when="date"},
-  {when="date_updated", prepend="updated (", append=")"},
-  {when="status"},
-  {when="word_count"}
+  { when = "date" },
+  { when = "date_updated", prepend = "updated (", append = ")" },
+  { when = "status" },
+  { when = "word_count" },
 ]
 
 [extra.menus]
 main = [
   { name = "Blog", url = "@base/blog/" },
-  { name = "Portfolio", url = "@base/portfolio/" }
+  { name = "Portfolio", url = "@base/portfolio/" },
 ]
 
 [extra.profiles.grossnate]
 
 name = "Nate Gross"
+og_image = "social-card.png"
+og_image_alt = "Gross.dev"
 
 social = [
   { name = "linkedin", url = "https://linkedin.com/in/nathangross" },

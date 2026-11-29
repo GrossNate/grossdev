@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1200"
+   height="630"
+   viewBox="0 0 317.49997 166.68748"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   sodipodi:docname="social-preview.svg"
+   inkscape:export-filename="static/android-icon.png"
+   inkscape:export-xdpi="76.800003"
+   inkscape:export-ydpi="76.800003"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.2102413"
+     inkscape:cx="-1127.2761"
+     inkscape:cy="-45.186174"
+     inkscape:window-width="1920"
+     inkscape:window-height="1022"
+     inkscape:window-x="0"
+     inkscape:window-y="30"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="background">
+    <rect
+       style="font-variation-settings:'wght' 700, 'YTLC' 540;fill:#dddddd;fill-opacity:1;stroke:none;stroke-width:0"
+       id="rect1"
+       width="317.5"
+       height="166.6875"
+       x="0"
+       y="0" />
+  </g>
+  <g
+     inkscape:label="G"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:50.8px;line-height:0.9;font-family:'Nunito Sans';-inkscape-font-specification:'Nunito Sans, @wght=700,YTLC=540';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 700, 'YTLC' 540;text-align:center;text-anchor:middle;fill:#222222;fill-opacity:1;stroke-width:0"
+       x="158.41982"
+       y="101.25075"
+       id="text1"><tspan
+         id="tspan1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:50.8px;font-family:'Nunito Sans';-inkscape-font-specification:'Nunito Sans, @wght=700,YTLC=540';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 700, 'YTLC' 540;fill:#222222;fill-opacity:1;stroke-width:0"
+         x="158.41982"
+         y="101.25075"
+         sodipodi:role="line">Gross.dev</tspan></text>
+  </g>
+</svg>
