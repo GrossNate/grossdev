@@ -57,6 +57,7 @@ og_image_alt = "Gross.dev"
 
 social = [
   { name = "linkedin", url = "https://linkedin.com/in/nathangross" },
+  { name = "sifa", url = "https://sifa.id/p/nate.gross.dev" },
   { name = "github", url = "https://github.com/GrossNate" },
   { name = "bluesky", url = "https://bsky.app/profile/nate.gross.dev" },
 ]
