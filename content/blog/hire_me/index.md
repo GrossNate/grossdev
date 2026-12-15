@@ -6,6 +6,7 @@ description = "You should hire me (and what I want in a job)."
 
 [extra]
 status = "draft"
+generate_social_card = true
 +++
 
 Hi, I'm Nate. I'm currently looking for a job as a software engineer/developer.

@@ -2,7 +2,7 @@
 template = "home.html"
 
 [extra]
-featured_project = "portfolio/govql.md"
+featured_project = "portfolio/govql/index.md"
 +++
 
 Hi, I'm Nate, a software engineer in Chicago, IL. I decided to set up this site
@@ -11,5 +11,7 @@ professionally-oriented and focused on software engineering, though I may
 occasionally post about some hobby projects in the physical world.
 
 I'm currently looking for a job, so if you've found this and think I might be a
-good fit, check out [my profile on LinkedIn](https://linkedin.com/in/nathangross)
-and send me a message there. <!-- Add another method for contacting me! -->
+good fit, check out
+[my profile on LinkedIn](https://linkedin.com/in/nathangross) and send me a
+message there. <!-- Add another method for contacting me! -->
+

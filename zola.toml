@@ -35,6 +35,7 @@ profile = "grossnate"
 
 # Don't need Mermaid support yet, but I surely will at some point.
 mermaid = true
+toc = false
 
 page_info = [
   { when = "date" },

@@ -9,6 +9,7 @@ links = [
   { name = "site", url = "https://requesthole.com" },
   { name = "source", url = "https://github.com/GrossNate/requesthole" }
 ]
+generate_social_card = true
 +++
 
 ## The problem

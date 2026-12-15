@@ -9,15 +9,16 @@ links = [
   { name = "site", url = "https://govql.us" },
   { name = "source", url = "https://github.com/govql/govql" }
 ]
+generate_social_card = true
 +++
 
 ## The problem
 
 I wanted to ~yell at~ provide constructive consituent feedback to one of my
 senators on some of his votes on nominations. Rather than saying, "I disagree
-with all the times you voted *x* way," I wanted to be able to say, "Over *x*
-nomination votes you've voted *y* way *z* times. That's *p*% - more than all but
-*q* senators in your party."
+with all the times you voted _x_ way," I wanted to be able to say, "Over _x_
+nomination votes you've voted _y_ way _z_ times. That's _p_% - more than all but
+_q_ senators in your party."
 
 There are some sources for this type of data, but none were kept up-to-date in
 the aggregate format I wanted. You can download vote data, one XML file at a

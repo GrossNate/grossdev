@@ -9,9 +9,11 @@ links = [
   { name = "site", url = "https://unilogs.github.io" },
   { name = "source", url = "https://github.com/unilogs/unilogs" }
 ]
+generate_social_card = true
 +++
 
-Check out the full case study: [unilogs.github.io/case-study](https://unilogs.github.io/case-study).
+Check out the full case study:
+[unilogs.github.io/case-study](https://unilogs.github.io/case-study).
 
 ## The problem
 

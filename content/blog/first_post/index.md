@@ -4,6 +4,7 @@ date = 2026-10-14
 description = "My first post. Why am I doing this? What am I doing?"
 [extra]
 status = "done"
+generate_social_card = true
 +++
 
 For quite a while I've had some ideas for things I wanted to write about, but I
@@ -63,4 +64,3 @@ current thinking)
 [^3]:
     Maggie Appleton on _The Pragmatic Engineer_ podcast:
     [youtu.be/KZSzF0KEFRg?t=4457&si=rgZvvLh4ZGXYrI2O](https://youtu.be/KZSzF0KEFRg?t=4457&si=rgZvvLh4ZGXYrI2O)
-
